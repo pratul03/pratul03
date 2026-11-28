@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pratul Makae</h1>
+<h1 align="center">Hi 👋, I'm Pratul Makar</h1>
 <h3 align="center">Full Stack Developer from India 🇮🇳</h3>
 
 <p align="center">
